@@ -1,0 +1,150 @@
+{
+  "name": "White Dark Blue",
+  "description": "Fond blanc avec écritures et détails bleu foncé.",
+  "authors": [
+    {
+      "name": "Maxence",
+      "id": ""
+    }
+  ],
+  "spec": 2,
+  "semanticColors": {
+    "HEADER_PRIMARY": [
+      "#102A56",
+      "#102A56",
+      "#102A56"
+    ],
+    "HEADER_SECONDARY": [
+      "#173766",
+      "#173766",
+      "#173766"
+    ],
+    "TEXT_NORMAL": [
+      "#102A56",
+      "#102A56",
+      "#102A56"
+    ],
+    "TEXT_MUTED": [
+      "#526987",
+      "#526987",
+      "#526987"
+    ],
+    "TEXT_LINK": [
+      "#173766",
+      "#173766",
+      "#173766"
+    ],
+    "CHANNELS_DEFAULT": [
+      "#173766",
+      "#173766",
+      "#173766"
+    ],
+    "CHANNEL_ICON": [
+      "#173766",
+      "#173766",
+      "#173766"
+    ],
+    "INTERACTIVE_NORMAL": [
+      "#173766",
+      "#173766",
+      "#173766"
+    ],
+    "INTERACTIVE_HOVER": [
+      "#102A56",
+      "#102A56",
+      "#102A56"
+    ],
+    "INTERACTIVE_ACTIVE": [
+      "#081F42",
+      "#081F42",
+      "#081F42"
+    ],
+    "INTERACTIVE_MUTED": [
+      "#9AAAC0",
+      "#9AAAC0",
+      "#9AAAC0"
+    ],
+    "BACKGROUND_PRIMARY": [
+      "#FFFFFF",
+      "#FFFFFF",
+      "#FFFFFF"
+    ],
+    "BACKGROUND_SECONDARY": [
+      "#FFFFFF",
+      "#FFFFFF",
+      "#FFFFFF"
+    ],
+    "BACKGROUND_SECONDARY_ALT": [
+      "#F7F9FC",
+      "#F7F9FC",
+      "#F7F9FC"
+    ],
+    "BACKGROUND_TERTIARY": [
+      "#F1F4F8",
+      "#F1F4F8",
+      "#F1F4F8"
+    ],
+    "BACKGROUND_ACCENT": [
+      "#E7EDF5",
+      "#E7EDF5",
+      "#E7EDF5"
+    ],
+    "BACKGROUND_FLOATING": [
+      "#FFFFFF",
+      "#FFFFFF",
+      "#FFFFFF"
+    ],
+    "CHANNELTEXTAREA_BACKGROUND": [
+      "#F1F4F8",
+      "#F1F4F8",
+      "#F1F4F8"
+    ],
+    "CHAT_BACKGROUND": [
+      "#FFFFFF",
+      "#FFFFFF",
+      "#FFFFFF"
+    ],
+    "KEYBOARD": [
+      "#FFFFFF",
+      "#FFFFFF",
+      "#FFFFFF"
+    ],
+    "SCROLLBAR_THIN_THUMB": [
+      "#173766",
+      "#173766",
+      "#173766"
+    ],
+    "SCROLLBAR_THIN_TRACK": [
+      "#EEF2F7",
+      "#EEF2F7",
+      "#EEF2F7"
+    ],
+    "SCROLLBAR_AUTO_THUMB": [
+      "#173766",
+      "#173766",
+      "#173766"
+    ],
+    "SCROLLBAR_AUTO_TRACK": [
+      "#EEF2F7",
+      "#EEF2F7",
+      "#EEF2F7"
+    ]
+  },
+  "rawColors": {
+    "PRIMARY_100": "#081F42",
+    "PRIMARY_200": "#102A56",
+    "PRIMARY_300": "#173766",
+    "PRIMARY_400": "#526987",
+    "PRIMARY_500": "#9AAAC0",
+    "PRIMARY_600": "#DCE3EC",
+    "PRIMARY_630": "#E7EDF5",
+    "PRIMARY_660": "#F1F4F8",
+    "PRIMARY_700": "#F7F9FC",
+    "PRIMARY_800": "#FFFFFF",
+    "PRIMARY_900": "#FFFFFF",
+    "BRAND_260": "#173766",
+    "BRAND_360": "#173766",
+    "BRAND_500": "#102A56",
+    "BRAND_560": "#081F42"
+  }
+}
